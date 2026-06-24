@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rumah makan Sarumpun Bambu</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Masakan padang</div>
+        <ul>
+            <li><a href="#makanan">Makanan</a></li>
+            <li><a href="#minuman">Minuman</a></li>
+            <li><a href="#lokasi">Lokasi</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+        <div>
+            <h1><span>Rumah Makan</span> Sarumpun Bambu</h1>
+            <p>Makanan Enak • Minuman Segar • Harga Bersahabat</p>
+        </div>
+    </section>
+
+    <section id="makanan">
+        <h2 class="title">Menu Makanan Favorit</h2>
+        <div class="grid">
+
+            <div class="card">
+                <img src="img/nasi telur bulat.jpg">
+                <div class="card-content">
+                    <h3>Nasi Telur Bulat</h3>
+                    <div class="price">Rp12.000</div>
+                    <button class="btn" onclick="addToCart('Nasi Telur Bulat',12000)">Tambah</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="img/Nasi Perkedel.jpg">
+                <div class="card-content">
+                    <h3>Nasi Perkedel</h3>
+                    <div class="price">Rp12.000</div>
+                    <button class="btn" onclick="addToCart('Nasi Perkedel',12000)">Tambah</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="img/Nasi Ayam gulai.jpg">
+                <div class="card-content">
+                    <h3>Nasi Ayam Gulai</h3>
+                    <div class="price">Rp19.000</div>
+                    <button class="btn" onclick="addToCart('Nasi Ayam Gulai',19000)">Tambah</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="img/Nasi Ikan Dencis Bakar.jpg">
+                <div class="card-content">
+                    <h3>Nasi ikan Dencis Bakar</h3>
+                    <div class="price">Rp19.000</div>
+                    <button class="btn" onclick="addToCart('Nasi Ikan Dencis Bakar',19000)">Tambah</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="img/Nasi Rendang.jpg">
+                <div class="card-content">
+                    <h3>Nasi Rendang</h3>
+                    <div class="price">Rp25.000</div>
+                    <button class="btn" onclick="addToCart('Nasi Rendang',25000)">Tambah</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="img/Nasi Ayam Bakar.jpg">
+                <div class="card-content">
+                    <h3>Nasi Ayam Bakar</h3>
+                    <div class="price">Rp19.000</div>
+                    <button class="btn" onclick="addToCart('Nasi Ayam Bakar',19000)">Tambah</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="img/Nasi Ikan Bakar.jpg">
+                <div class="card-content">
+                    <h3>Nasi Ikan Bakar</h3>
+                    <div class="price">Rp19.000</div>
+                    <button class="btn" onclick="addToCart('Nasi Ikan Baka',19000)">Tambah</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="img/Nasi Ikan Gulai.jpg">
+                <div class="card-content">
+                    <h3>Nasi Ikan Gulai</h3>
+                    <div class="price">Rp21.000</div>
+                    <button class="btn" onclick="addToCart('Nasi Ikan Gulai',21000)">Tambah</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="img/Nasi Tunjang.jpg">
+                <div class="card-content">
+                    <h3>Nasi Tunjang</h3>
+                    <div class="price">Rp26.000</div>
+                    <button class="btn" onclick="addToCart('Nasi Tunjang',26000)">Tambah</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="img/Kerupuk Jangek.jpg">
+                <div class="card-content">
+                    <h3>Kerupuk Jangek</h3>
+                    <div class="price">Rp4.000</div>
+                    <button class="btn" onclick="addToCart('Kerupuk Jangek',4000)">Tambah</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="minuman">
+        <h2 class="title">Menu Minuman</h2>
+        <div class="grid">
+            <div class="card"><img src="img/Es Susu.jpg"><div class="card-content"><h3>Es Susu</h3><div class="price">Rp9.000</div><button class="btn" onclick="addToCart('Es Teh Jumbo',8000)">Tambah</button></div></div>
+            <div class="card"><img src="img/Es Teh.jpg"><div class="card-content"><h3>Es Teh</h3><div class="price">Rp7.000</div><button class="btn" onclick="addToCart('Jus Alpukat',15000)">Tambah</button></div></div>
+            <div class="card"><img src="img/Es Jeruk.jpg"><div class="card-content"><h3>Es Jeruk</h3><div class="price">Rp9.000</div><button class="btn" onclick="addToCart('Kopi Susu',18000)">Tambah</button></div></div>
+            <div class="card"><img src="img/Kopi Hitam.jpg"><div class="card-content"><h3>Kopi Hitam</h3><div class="price">Rp7.000</div><button class="btn" onclick="addToCart('Kopi Susu',18000)">Tambah</button></div></div>
+        </div>
+    </section>
+
+    <section id="lokasi">
+        <h2 class="title">Lokasi &amp; Kontak</h2>
+
+        <div style="max-width:1100px;margin:auto;display:grid;grid-template-columns:1.2fr 1fr;gap:30px;align-items:stretch;">
+
+            <div style="background:#1e293b;padding:40px;border-radius:20px;box-shadow:0 10px 30px rgba(0,0,0,.25);border:1px solid rgba(255,255,255,.08);">
+
+                <h3 style="font-size:28px;color:#f97316;margin-bottom:20px;">
+                    Kuliner Premium
+                </h3>
+
+                <p style="color:#cbd5e1;line-height:1.8;font-size:16px;margin-bottom:30px;">
+                    Menyajikan makanan dan minuman berkualitas dengan cita rasa terbaik untuk pelanggan.
+                    Datang langsung ke lokasi kami atau pesan online dengan cepat.
+                </p>
+
+                <div style="display:flex;flex-direction:column;gap:18px;">
+
+                    <div>
+                        <p style="font-size:14px;color:#94a3b8;">Alamat</p>
+                        <p style="font-size:18px;">Jl. Yos Sudarso, Taba Pingin, Kec. Lubuk Linggau Sel. II, Kota Lubuklinggau, Sumatera Selatan 31620</p>
+                    </div>
+
+                    <div>
+                        <p style="font-size:14px;color:#94a3b8;">Jam Operasional</p>
+                        <p style="font-size:18px;">08:00 - 22:00 WIB</p>
+                    </div>
+
+                    <div>
+                        <p style="font-size:14px;color:#94a3b8;">Telepon</p>
+                        <p style="font-size:18px;">0812-1375-2972</p>
+                    </div>
+
+                </div>
+
+                <div style="margin-top:30px;display:flex;gap:15px;flex-wrap:wrap;">
+                    <iframe src="https://www.google.com/maps?q=Jl.+Yos+Sudarso,+Taba+Pingin,+Lubuklinggau&amp;output=embed" style="border:0;width:100%;min-height:420px;" allowfullscreen="" loading="lazy">
+                    </iframe>
+
+                    <a target="_blank" href="https://wa.me/6281213752972" style="display:inline-block;padding:14px 25px;background:#25D366;color:white;text-decoration:none;border-radius:50px;font-weight:600;transition:.3s;">
+                        Hubungi WhatsApp
+                    </a>
+                </div>
+
+            </div>
+
+            <div style="background:#0f172a;border-radius:20px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.25);border:1px solid rgba(255,255,255,.08);">
+            </div>
+
+        </div>
+    </section>
+
+    <div id="cartBox">
+        <h3 style="color:#f97316;">🛒 Keranjang</h3>
+        <ul id="cartItems"></ul>
+        <p>Total: <span id="total">Rp0</span></p>
+        <button class="btn" onclick="checkoutWA()">Pesan Semua</button>
+        <button class="btn" style="background:red;" onclick="clearCart()">Batal</button>
+    </div>
+
+    <footer>© 2026 Kuliner Premium</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
